@@ -16,10 +16,13 @@
 
 ##  3. 기본 화질이 높게 잡혀 있기 때문에 화질을 낮추고 스트리밍을 합니다.
 
-![화질](https://user-images.githubusercontent.com/87625884/207621938-d43cb611-a7cf-4d5e-be7d-a44f5cc57a9e.PNG)
+![화질](https://user-images.githubusercontent.com/87625884/207624009-b7da9090-cc22-4416-bf44-2bf139b59287.PNG)
 
-==> 여기서 call 버튼을 누르고, 종료를 원하면 Hang up을 클릭하는 것인데 카메라에 문제가 있는지 캠이 켜지지 않는 문제가 
-    발생했습니다.
+==> 여기서 아래 사진처럼 call 버튼을 누르고, 종료를 원하면 Hang up을 클릭하는 것인데 카메라에 문제가 있는지 두 번쨰 사진처럼
+    캠이 켜지지 않는 문제가 발생했습니다.
+
+![cctv 16](https://user-images.githubusercontent.com/87625884/207624127-85878905-6f7a-439b-8804-cb21986bff1b.PNG)
+
 
 ![cctv 15](https://user-images.githubusercontent.com/87625884/207622566-328db5cd-672e-4cba-8b21-31f45ced538a.PNG)
 
