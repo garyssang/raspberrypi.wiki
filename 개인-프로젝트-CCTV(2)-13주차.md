@@ -2,7 +2,7 @@
 
 ## 1. VNC에 들어가서 다음 주소로 이동을 해줍니다. 
 
-`http://localhost:8080`
+### `http://localhost:8080`
 
 ![8080](https://user-images.githubusercontent.com/87625884/207620714-83a6f59b-fd5e-4d0c-92ff-28bc3dc96073.PNG)
 
