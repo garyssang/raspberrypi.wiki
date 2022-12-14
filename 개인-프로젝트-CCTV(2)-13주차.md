@@ -26,4 +26,4 @@
 
 ![cctv 15](https://user-images.githubusercontent.com/87625884/207622566-328db5cd-672e-4cba-8b21-31f45ced538a.PNG)
 
-다음 주차에는 문제의 원인을 찾아내고 밝혀 해결 할 예정입니다. 
+다음 주차에는 문제의 원인을 찾아내고 밝혀 해결 해 나갈 예정입니다. 
