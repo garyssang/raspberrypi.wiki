@@ -16,6 +16,9 @@
 
 ### `nopreview = yes`
 
+### 
+
+
 ![image](https://user-images.githubusercontent.com/87625884/207786129-ad0335c6-3b50-40c2-8dfd-043b70e5b96d.png)
 
 ## ==> 카메라 작동 확인
@@ -63,6 +66,27 @@
 
 ![모션6](https://user-images.githubusercontent.com/87625884/207803385-96b3593d-8649-4dbc-a4a7-00605d263863.PNG)
 
+### (4) 모션을 감지하면 네모박스를 그려줄 수 있도록 설정합니다. 
+###     이후 네모박스를 Red로 설정합니다.
 
+`locate_motion_mode on`
+`locate_motion style redbox`
 
+![모션7](https://user-images.githubusercontent.com/87625884/207810916-59d91d69-4c54-48bb-9c65-e75880af5d56.PNG)
+
+### (5) stream_port를 8081로 설정합니다.
+
+## stream_motion on으로 설정하면 motion을 감지할 수 있습니다.
+
+## stream_localhost off로 설정하면 외부에서도 접근 가능합니다.
+
+![모션8](https://user-images.githubusercontent.com/87625884/207811402-c0a63604-fb1f-455c-a093-488e98e36af8.PNG)
+
+### (6 )webcontrol_port를 8082로 설정합니다.
+
+## webcontrol_localhost off로 설정하면 외부에서도 접근 가능합니다.
+
+=> 이렇게 설정하면 웹 브라우저에서 motion을 설정할 수 있고, 제어할 수 있습니다.
+
+![모션9](https://user-images.githubusercontent.com/87625884/207811618-b91bfcdf-001b-4825-a5bc-7d4c24b41e40.PNG)
 
