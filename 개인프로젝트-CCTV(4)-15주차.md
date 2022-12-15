@@ -17,6 +17,7 @@
 
 ![모션11](https://user-images.githubusercontent.com/87625884/207812490-74d5d056-4169-4db7-ac3a-e927c979879f.PNG)
 
+
 ![모션12](https://user-images.githubusercontent.com/87625884/207812514-581a81ce-19d7-4b57-8b8c-1694f8c43d11.PNG)
 
 ## --> motion 을 감지하면 폴더에 감지된 영상을 녹화해서 저장해줍니다.
